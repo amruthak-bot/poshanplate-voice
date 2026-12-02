@@ -1,23 +1,4 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Cache-Control" content="no-cache">
-<title>PoshanPlate prototype</title><link rel="stylesheet" href="main.css?v=15"></head>
-<body><div id="root"></div><script src="main.js?v=15"></script>
-<script>
-// Self-refresh safeguard: if the page loaded a stale main.js (an old build, or none at all),
-// reload once per session so a cached copy never keeps serving an old prototype.
-(function () {
-  window.addEventListener('load', function () {
-    setTimeout(function () {
-      try {
-        var ok = typeof window.POSHAN_BUILD === 'string' && window.POSHAN_BUILD.indexOf('build 15') === 0;
-        if (!ok && !sessionStorage.getItem('pp-reload15')) {
-          sessionStorage.setItem('pp-reload15', '1');
-          location.reload();
-        }
-      } catch (e) { /* ignore */ }
-    }, 4000);
-  });
-})();
-</script>
-</body></html>
+<title>PoshanPlate prototype</title><link rel="stylesheet" href="main.css?v=13"></head>
+<body><div id="root"></div><script src="main.js?v=13"></script></body></html>
